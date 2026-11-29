@@ -1,0 +1,377 @@
+{
+ "date": "2026-11-29",
+ "summary": {
+  "pages_in_sitemap": 284,
+  "pages_ok": 284,
+  "sitemaps": {
+   "post-sitemap.xml": 112,
+   "page-sitemap.xml": 45,
+   "comparison-sitemap.xml": 2,
+   "strategy-sitemap.xml": 36,
+   "case_studies-sitemap.xml": 36,
+   "team-sitemap.xml": 7,
+   "sb_services-sitemap.xml": 33,
+   "toolset-sitemap.xml": 12,
+   "local-sitemap.xml": 1
+  },
+  "median_response_ms": 822.0,
+  "internal_links_found": 536,
+  "crawler_access": {
+   "Googlebot": true,
+   "Bingbot": true,
+   "Google-Extended": true,
+   "GPTBot": true,
+   "OAI-SearchBot": true,
+   "ChatGPT-User": true,
+   "ClaudeBot": true,
+   "Claude-SearchBot": true,
+   "PerplexityBot": true,
+   "CCBot": true
+  },
+  "psi": {
+   "https://www.searchbloom.com/": {
+    "score": 66,
+    "lcp_ms": 4369,
+    "cls": 0,
+    "tbt_ms": 478,
+    "field": {
+     "overall": "AVERAGE",
+     "lcp_ms": 2266,
+     "inp_ms": 139,
+     "cls": 0.0
+    }
+   },
+   "https://www.searchbloom.com/generative-engine-optimization/": {
+    "score": 63,
+    "lcp_ms": 5980,
+    "cls": 0,
+    "tbt_ms": 99,
+    "field": null
+   },
+   "https://www.searchbloom.com/answer-engine-optimization/": {
+    "score": 74,
+    "lcp_ms": 3770,
+    "cls": 0,
+    "tbt_ms": 450,
+    "field": null
+   },
+   "https://www.searchbloom.com/strategy/best-ai-seo-agency-companies-services-usa/": {
+    "score": 56,
+    "lcp_ms": 10746,
+    "cls": 0,
+    "tbt_ms": 166,
+    "field": null
+   },
+   "https://www.searchbloom.com/ecommerce-seo/": {
+    "score": 74,
+    "lcp_ms": 2739,
+    "cls": 0,
+    "tbt_ms": 538,
+    "field": null
+   }
+  },
+  "site_core_web_vitals": {
+   "overall": "AVERAGE",
+   "lcp_ms": 2161,
+   "inp_ms": 171,
+   "cls": 0.0,
+   "lcp_rating": "good",
+   "inp_rating": "good",
+   "cls_rating": "good"
+  }
+ },
+ "findings": [
+  {
+   "id": "broken_internal_links",
+   "severity": "high",
+   "kind": "links",
+   "title": "Broken internal links",
+   "detail": "3 internal link(s) point to URLs that return an error, so visitors and crawlers hit dead ends. Each sits on a live page (linked_from): fix the link there, or redirect the dead URL.",
+   "count": 3,
+   "urls": [
+    "https://www.searchbloom.com/blog/3-easy-tips-to-creating-content-people-will-share/",
+    "https://www.searchbloom.com/blog/4-old-school-seo-tactics-to-stop-now/",
+    "https://www.searchbloom.com/blog/landing-pages-for-events/"
+   ],
+   "data": {
+    "broken_links": [
+     {
+      "dead_url": "https://www.searchbloom.com/blog/3-easy-tips-to-creating-content-people-will-share/",
+      "status": 404,
+      "linked_from": "https://www.searchbloom.com/blog/brand-building-through-storytelling/"
+     },
+     {
+      "dead_url": "https://www.searchbloom.com/blog/4-old-school-seo-tactics-to-stop-now/",
+      "status": 404,
+      "linked_from": "https://www.searchbloom.com/blog/seo-is-dead/"
+     },
+     {
+      "dead_url": "https://www.searchbloom.com/blog/landing-pages-for-events/",
+      "status": 404,
+      "linked_from": "https://www.searchbloom.com/blog/5-cro-tips-you-can-use-now/"
+     }
+    ]
+   },
+   "status": "ongoing"
+  },
+  {
+   "id": "cwv|https://www.searchbloom.com/generative-engine-optimization/",
+   "severity": "medium",
+   "kind": "performance",
+   "title": "Page speed needs work",
+   "detail": "lab LCP 5980 ms (no real-user data for this page).",
+   "count": 1,
+   "urls": [
+    "https://www.searchbloom.com/generative-engine-optimization/"
+   ],
+   "data": {
+    "score": 63,
+    "lcp_ms": 5980,
+    "cls": 0,
+    "tbt_ms": 99,
+    "field": null,
+    "origin_field": {
+     "overall": "AVERAGE",
+     "lcp_ms": 2161,
+     "inp_ms": 171,
+     "cls": 0.0
+    },
+    "runs": [
+     {
+      "score": 63,
+      "lcp_ms": 5962
+     },
+     {
+      "score": 77,
+      "lcp_ms": 4106
+     },
+     {
+      "score": 63,
+      "lcp_ms": 5980
+     }
+    ]
+   },
+   "status": "new"
+  },
+  {
+   "id": "server_slower|2026-11-29",
+   "severity": "medium",
+   "kind": "performance",
+   "title": "The server is slower than usual",
+   "detail": "Median HTML response today is 822.0 ms, against a median of 229.0 ms over the previous 7 days.",
+   "count": 0,
+   "urls": [],
+   "data": {},
+   "status": "new"
+  },
+  {
+   "id": "missing_meta",
+   "severity": "medium",
+   "kind": "on-page",
+   "title": "Pages without a meta description",
+   "detail": "8 page(s) have no meta description.",
+   "count": 8,
+   "urls": [
+    "https://www.searchbloom.com/sitemap/",
+    "https://www.searchbloom.com/case-studies/ads/ecommerce-seed-store/",
+    "https://www.searchbloom.com/team/jordan-rininger/",
+    "https://www.searchbloom.com/team/elizabeth-wise/",
+    "https://www.searchbloom.com/team/jonathan-rogers/",
+    "https://www.searchbloom.com/team/jordan-conner/",
+    "https://www.searchbloom.com/team/cody-c-jensen/",
+    "https://www.searchbloom.com/team/callie-king-stevens/"
+   ],
+   "data": {},
+   "status": "ongoing"
+  },
+  {
+   "id": "h1_missing",
+   "severity": "medium",
+   "kind": "on-page",
+   "title": "Pages without an H1",
+   "detail": "7 page(s) have no H1 heading.",
+   "count": 7,
+   "urls": [
+    "https://www.searchbloom.com/awards/",
+    "https://www.searchbloom.com/contact-us/",
+    "https://www.searchbloom.com/sitemap/",
+    "https://www.searchbloom.com/team/",
+    "https://www.searchbloom.com/tools/",
+    "https://www.searchbloom.com/compare/",
+    "https://www.searchbloom.com/strategy/"
+   ],
+   "data": {},
+   "status": "ongoing"
+  },
+  {
+   "id": "cwv|https://www.searchbloom.com/strategy/best-ai-seo-agency-companies-services-usa/",
+   "severity": "medium",
+   "kind": "performance",
+   "title": "Page speed needs work",
+   "detail": "lab LCP 10746 ms (no real-user data for this page).",
+   "count": 1,
+   "urls": [
+    "https://www.searchbloom.com/strategy/best-ai-seo-agency-companies-services-usa/"
+   ],
+   "data": {
+    "score": 56,
+    "lcp_ms": 10746,
+    "cls": 0,
+    "tbt_ms": 166,
+    "field": null,
+    "origin_field": {
+     "overall": "AVERAGE",
+     "lcp_ms": 2161,
+     "inp_ms": 171,
+     "cls": 0.0
+    },
+    "runs": [
+     {
+      "score": 56,
+      "lcp_ms": 10545
+     },
+     {
+      "score": 83,
+      "lcp_ms": 3690
+     },
+     {
+      "score": 56,
+      "lcp_ms": 10746
+     }
+    ]
+   },
+   "status": "ongoing"
+  },
+  {
+   "id": "long_meta",
+   "severity": "low",
+   "kind": "on-page",
+   "title": "Meta descriptions likely cut off",
+   "detail": "44 meta description(s) are longer than 165 characters.",
+   "count": 44,
+   "urls": [
+    "https://www.searchbloom.com/blog/5-steps-to-better-meta-descriptions/",
+    "https://www.searchbloom.com/blog/seo-not-the-sole-path-to-site-traffic/",
+    "https://www.searchbloom.com/blog/three-cheers-for-negative-reviews/",
+    "https://www.searchbloom.com/blog/want-big-ppc-results-think-small/",
+    "https://www.searchbloom.com/blog/meta-descriptions-improve-seo/",
+    "https://www.searchbloom.com/blog/think-like-the-customer/",
+    "https://www.searchbloom.com/blog/social-reputation-management/",
+    "https://www.searchbloom.com/blog/15-seo-tips-for-ecommerce-seo/",
+    "https://www.searchbloom.com/blog/4-pinterest-tips-for-non-e-commerce-companies/",
+    "https://www.searchbloom.com/blog/5-cro-tips-you-can-use-now/"
+   ],
+   "data": {},
+   "status": "ongoing"
+  },
+  {
+   "id": "long_title",
+   "severity": "low",
+   "kind": "on-page",
+   "title": "Titles likely cut off in results",
+   "detail": "41 title(s) are longer than 65 characters.",
+   "count": 41,
+   "urls": [
+    "https://www.searchbloom.com/blog/how-to-make-sure-your-seo-delivers-the-roi-you-are-seeking/",
+    "https://www.searchbloom.com/blog/ecommerce-on-page-seo-tactics-you-need-to-pay-attention-to/",
+    "https://www.searchbloom.com/blog/6-ways-smaller-companies-can-keep-up-with-ecommerce-giants/",
+    "https://www.searchbloom.com/blog/why-topical-authority-may-be-the-most-critical-aspect-of-seo/",
+    "https://www.searchbloom.com/blog/seo-content-frameworks-guide/",
+    "https://www.searchbloom.com/blog/38-conversion-rate-optimization-recommendations-tips-to-test-searchbloom/",
+    "https://www.searchbloom.com/blog/google-search-great-decoupling-clicks-impressions/",
+    "https://www.searchbloom.com/blog/information-gain-score/",
+    "https://www.searchbloom.com/blog/embedding-audit-seo/",
+    "https://www.searchbloom.com/blog/information-gain-density/"
+   ],
+   "data": {},
+   "status": "ongoing"
+  },
+  {
+   "id": "h1_multiple",
+   "severity": "low",
+   "kind": "on-page",
+   "title": "Pages with more than one H1",
+   "detail": "2 page(s) have several H1 headings.",
+   "count": 2,
+   "urls": [
+    "https://www.searchbloom.com/blog/surfer-ai-content-review-the-ultimate-guide/",
+    "https://www.searchbloom.com/blog/ultimate-guide-to-shopify-seo-6-steps-for-success/"
+   ],
+   "data": {},
+   "status": "ongoing"
+  }
+ ],
+ "resolved": [],
+ "first_run": false,
+ "review": {
+  "status": "amber",
+  "headline": "All 284 sitemap pages load and crawlers are allowed, but three internal links return 404 and today's server response times are slower than usual.",
+  "priorities": [
+   {
+    "title": "Server responses slower than usual today",
+    "severity": "medium",
+    "is_new": true,
+    "why": "Median HTML response reached 822 ms today, against a 229 ms median over the previous 7 days, which can slow crawling and visits.",
+    "action": "Dev or hosting team should check server logs and recent deploys, then recheck response times over the next few days.",
+    "urls": []
+   },
+   {
+    "title": "Three internal links lead to 404 pages",
+    "severity": "high",
+    "is_new": false,
+    "why": "Visitors and crawlers hit dead ends from live pages, which wastes internal link value and hurts the experience.",
+    "action": "Content team should update the links on the three source pages or redirect the dead URLs to the right replacements.",
+    "urls": [
+     "https://www.searchbloom.com/blog/3-easy-tips-to-creating-content-people-will-share/",
+     "https://www.searchbloom.com/blog/4-old-school-seo-tactics-to-stop-now/",
+     "https://www.searchbloom.com/blog/landing-pages-for-events/"
+    ]
+   },
+   {
+    "title": "Generative engine optimization page loads slowly in lab tests",
+    "severity": "medium",
+    "is_new": true,
+    "why": "Lab LCP is 5980 ms on this page with no real-user data; its three runs measured 4106 to 5980 ms.",
+    "action": "Web team should review the largest above-the-fold elements and images on this page, then retest with PageSpeed Insights.",
+    "urls": [
+     "https://www.searchbloom.com/generative-engine-optimization/"
+    ]
+   },
+   {
+    "title": "Best AI SEO agency page is the slowest in lab tests",
+    "severity": "medium",
+    "is_new": false,
+    "why": "Lab LCP is 10746 ms with a score of 56, and the page has no real-user data to show how visitors experience it.",
+    "action": "Web team should compress or lazy-load the heavy assets on this page and retest; its runs ranged from 3690 to 10746 ms.",
+    "urls": [
+     "https://www.searchbloom.com/strategy/best-ai-seo-agency-companies-services-usa/"
+    ]
+   },
+   {
+    "title": "Pages missing meta descriptions and H1 headings",
+    "severity": "medium",
+    "is_new": false,
+    "why": "8 pages lack a meta description and 7 lack an H1, which weakens how these pages are summarised in results and read by machines.",
+    "action": "Content or SEO team should add unique meta descriptions and one H1 to the listed pages, starting with the team bios and the sitemap page.",
+    "urls": [
+     "https://www.searchbloom.com/sitemap/",
+     "https://www.searchbloom.com/team/",
+     "https://www.searchbloom.com/contact-us/",
+     "https://www.searchbloom.com/case-studies/ads/ecommerce-seed-store/"
+    ]
+   }
+  ],
+  "changes": "Two findings are new since yesterday: the median server response rose to 822 ms from a 229 ms weekly median, and the generative engine optimization page showed a slow lab LCP. The broken internal links, missing meta descriptions, missing H1s and long titles and meta descriptions were already open. No pages were resolved.",
+  "healthy": [
+   "All 284 sitemap pages returned OK.",
+   "Googlebot, Bingbot, and the AI crawlers checked (GPTBot, ClaudeBot, PerplexityBot and others) are allowed by robots.txt.",
+   "Site-wide real-user Core Web Vitals are rated good for LCP, INP and CLS."
+  ],
+  "_written_by": "claude-haiku-5-5",
+  "_tokens": {
+   "in": 5435,
+   "out": 2690
+  },
+  "notes": []
+ }
+}
