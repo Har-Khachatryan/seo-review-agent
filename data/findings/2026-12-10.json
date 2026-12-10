@@ -1,0 +1,466 @@
+{
+ "date": "2026-12-10",
+ "summary": {
+  "pages_in_sitemap": 284,
+  "pages_ok": 34,
+  "sitemaps": {
+   "post-sitemap.xml": 112,
+   "page-sitemap.xml": 45,
+   "comparison-sitemap.xml": 2,
+   "strategy-sitemap.xml": 36,
+   "case_studies-sitemap.xml": 36,
+   "team-sitemap.xml": 7,
+   "sb_services-sitemap.xml": 33,
+   "toolset-sitemap.xml": 12,
+   "local-sitemap.xml": 1
+  },
+  "median_response_ms": 98.0,
+  "internal_links_found": 155,
+  "crawler_access": {
+   "Googlebot": true,
+   "Bingbot": true,
+   "Google-Extended": true,
+   "GPTBot": true,
+   "OAI-SearchBot": true,
+   "ChatGPT-User": true,
+   "ClaudeBot": true,
+   "Claude-SearchBot": true,
+   "PerplexityBot": true,
+   "CCBot": true
+  },
+  "psi": {
+   "https://www.searchbloom.com/": {
+    "score": 71,
+    "lcp_ms": 4651,
+    "cls": 0,
+    "tbt_ms": 347,
+    "field": {
+     "overall": "AVERAGE",
+     "lcp_ms": 2374,
+     "inp_ms": 175,
+     "cls": 0.0
+    }
+   },
+   "https://www.searchbloom.com/generative-engine-optimization/": {
+    "score": 79,
+    "lcp_ms": 4270,
+    "cls": 0,
+    "tbt_ms": 181,
+    "field": null
+   },
+   "https://www.searchbloom.com/answer-engine-optimization/": {
+    "score": 69,
+    "lcp_ms": 4365,
+    "cls": 0,
+    "tbt_ms": 446,
+    "field": null
+   },
+   "https://www.searchbloom.com/strategy/best-ai-seo-agency-companies-services-usa/": {
+    "score": 90,
+    "lcp_ms": 2683,
+    "cls": 0,
+    "tbt_ms": 186,
+    "field": null
+   },
+   "https://www.searchbloom.com/ecommerce-seo/": {
+    "score": 78,
+    "lcp_ms": 4395,
+    "cls": 0,
+    "tbt_ms": 192,
+    "field": null
+   }
+  },
+  "site_core_web_vitals": {
+   "overall": "AVERAGE",
+   "lcp_ms": 2072,
+   "inp_ms": 169,
+   "cls": 0.0,
+   "lcp_rating": "good",
+   "inp_rating": "good",
+   "cls_rating": "good"
+  }
+ },
+ "findings": [
+  {
+   "id": "status_4xx",
+   "severity": "critical",
+   "kind": "availability",
+   "title": "Sitemap pages return a client error",
+   "detail": "250 page(s) in the sitemap return HTTP 4xx (likely 404). 250 of them answered 200 yesterday.",
+   "count": 250,
+   "urls": [
+    "https://www.searchbloom.com/blog/15-seo-tips-for-ecommerce-seo/",
+    "https://www.searchbloom.com/blog/4-pinterest-tips-for-non-e-commerce-companies/",
+    "https://www.searchbloom.com/blog/5-cro-tips-you-can-use-now/",
+    "https://www.searchbloom.com/blog/5-tips-for-auditing-your-seo-audit/",
+    "https://www.searchbloom.com/blog/7-local-link-building-tips/",
+    "https://www.searchbloom.com/blog/7-seo-tips-for-using-videos/",
+    "https://www.searchbloom.com/blog/ecommerce-on-page-seo-tactics-you-need-to-pay-attention-to/",
+    "https://www.searchbloom.com/blog/6-reasons-why-seo-is-not-working-for-you/",
+    "https://www.searchbloom.com/blog/6-ways-smaller-companies-can-keep-up-with-ecommerce-giants/",
+    "https://www.searchbloom.com/blog/leadpages-v-s-unbounce/"
+   ],
+   "data": {
+    "worked_yesterday": [
+     "https://www.searchbloom.com/blog/15-seo-tips-for-ecommerce-seo/",
+     "https://www.searchbloom.com/blog/4-pinterest-tips-for-non-e-commerce-companies/",
+     "https://www.searchbloom.com/blog/5-cro-tips-you-can-use-now/",
+     "https://www.searchbloom.com/blog/5-tips-for-auditing-your-seo-audit/",
+     "https://www.searchbloom.com/blog/7-local-link-building-tips/",
+     "https://www.searchbloom.com/blog/7-seo-tips-for-using-videos/",
+     "https://www.searchbloom.com/blog/ecommerce-on-page-seo-tactics-you-need-to-pay-attention-to/",
+     "https://www.searchbloom.com/blog/6-reasons-why-seo-is-not-working-for-you/",
+     "https://www.searchbloom.com/blog/6-ways-smaller-companies-can-keep-up-with-ecommerce-giants/",
+     "https://www.searchbloom.com/blog/leadpages-v-s-unbounce/"
+    ]
+   },
+   "status": "new"
+  },
+  {
+   "id": "broken_internal_links",
+   "severity": "high",
+   "kind": "links",
+   "title": "Broken internal links",
+   "detail": "18 internal link(s) point to URLs that return an error, so visitors and crawlers hit dead ends. Each sits on a live page (linked_from): fix the link there, or redirect the dead URL.",
+   "count": 18,
+   "urls": [
+    "https://www.searchbloom.com/agreements/terms-and-conditions/",
+    "https://www.searchbloom.com/blog/seo/",
+    "https://www.searchbloom.com/blog/seo/off-site-optimization/",
+    "https://www.searchbloom.com/case-studies/ads/",
+    "https://www.searchbloom.com/case-studies/cro/",
+    "https://www.searchbloom.com/case-studies/ecommerce-seo/",
+    "https://www.searchbloom.com/case-studies/local-seo/",
+    "https://www.searchbloom.com/case-studies/national-seo/",
+    "https://www.searchbloom.com/entitymap.html",
+    "https://www.searchbloom.com/blog/seo/content-marketing/"
+   ],
+   "data": {
+    "broken_links": [
+     {
+      "dead_url": "https://www.searchbloom.com/agreements/terms-and-conditions/",
+      "status": 429,
+      "linked_from": "https://www.searchbloom.com/blog/link-building-services-guide/"
+     },
+     {
+      "dead_url": "https://www.searchbloom.com/blog/seo/",
+      "status": 429,
+      "linked_from": "https://www.searchbloom.com/blog/link-building-services-guide/"
+     },
+     {
+      "dead_url": "https://www.searchbloom.com/blog/seo/off-site-optimization/",
+      "status": 429,
+      "linked_from": "https://www.searchbloom.com/blog/link-building-services-guide/"
+     },
+     {
+      "dead_url": "https://www.searchbloom.com/case-studies/ads/",
+      "status": 429,
+      "linked_from": "https://www.searchbloom.com/blog/link-building-services-guide/"
+     },
+     {
+      "dead_url": "https://www.searchbloom.com/case-studies/cro/",
+      "status": 429,
+      "linked_from": "https://www.searchbloom.com/blog/link-building-services-guide/"
+     },
+     {
+      "dead_url": "https://www.searchbloom.com/case-studies/ecommerce-seo/",
+      "status": 429,
+      "linked_from": "https://www.searchbloom.com/blog/link-building-services-guide/"
+     },
+     {
+      "dead_url": "https://www.searchbloom.com/case-studies/local-seo/",
+      "status": 429,
+      "linked_from": "https://www.searchbloom.com/blog/link-building-services-guide/"
+     },
+     {
+      "dead_url": "https://www.searchbloom.com/case-studies/national-seo/",
+      "status": 429,
+      "linked_from": "https://www.searchbloom.com/blog/link-building-services-guide/"
+     },
+     {
+      "dead_url": "https://www.searchbloom.com/entitymap.html",
+      "status": 429,
+      "linked_from": "https://www.searchbloom.com/blog/link-building-services-guide/"
+     },
+     {
+      "dead_url": "https://www.searchbloom.com/blog/seo/content-marketing/",
+      "status": 429,
+      "linked_from": "https://www.searchbloom.com/blog/how-to-boost-your-blogs-popularity/"
+     }
+    ]
+   },
+   "status": "ongoing"
+  },
+  {
+   "id": "cwv|https://www.searchbloom.com/generative-engine-optimization/",
+   "severity": "medium",
+   "kind": "performance",
+   "title": "Page speed needs work",
+   "detail": "lab LCP 4270 ms (no real-user data for this page).",
+   "count": 1,
+   "urls": [
+    "https://www.searchbloom.com/generative-engine-optimization/"
+   ],
+   "data": {
+    "score": 79,
+    "lcp_ms": 4270,
+    "cls": 0,
+    "tbt_ms": 181,
+    "field": null,
+    "origin_field": {
+     "overall": "AVERAGE",
+     "lcp_ms": 2072,
+     "inp_ms": 169,
+     "cls": 0.0
+    },
+    "runs": [
+     {
+      "score": 79,
+      "lcp_ms": 4184
+     },
+     {
+      "score": 79,
+      "lcp_ms": 4270
+     },
+     {
+      "score": 79,
+      "lcp_ms": 4426
+     }
+    ]
+   },
+   "status": "ongoing"
+  },
+  {
+   "id": "cwv|https://www.searchbloom.com/answer-engine-optimization/",
+   "severity": "medium",
+   "kind": "performance",
+   "title": "Page speed needs work",
+   "detail": "lab LCP 4365 ms (no real-user data for this page).",
+   "count": 1,
+   "urls": [
+    "https://www.searchbloom.com/answer-engine-optimization/"
+   ],
+   "data": {
+    "score": 69,
+    "lcp_ms": 4365,
+    "cls": 0,
+    "tbt_ms": 446,
+    "field": null,
+    "origin_field": {
+     "overall": "AVERAGE",
+     "lcp_ms": 2072,
+     "inp_ms": 169,
+     "cls": 0.0
+    },
+    "runs": [
+     {
+      "score": 67,
+      "lcp_ms": 4288
+     },
+     {
+      "score": 69,
+      "lcp_ms": 4365
+     },
+     {
+      "score": 79,
+      "lcp_ms": 4426
+     }
+    ]
+   },
+   "status": "ongoing"
+  },
+  {
+   "id": "cwv|https://www.searchbloom.com/ecommerce-seo/",
+   "severity": "medium",
+   "kind": "performance",
+   "title": "Page speed needs work",
+   "detail": "lab LCP 4395 ms (no real-user data for this page).",
+   "count": 1,
+   "urls": [
+    "https://www.searchbloom.com/ecommerce-seo/"
+   ],
+   "data": {
+    "score": 78,
+    "lcp_ms": 4395,
+    "cls": 0,
+    "tbt_ms": 192,
+    "field": null,
+    "origin_field": {
+     "overall": "AVERAGE",
+     "lcp_ms": 2072,
+     "inp_ms": 169,
+     "cls": 0.0
+    },
+    "runs": [
+     {
+      "score": 81,
+      "lcp_ms": 4255
+     },
+     {
+      "score": 69,
+      "lcp_ms": 4356
+     },
+     {
+      "score": 78,
+      "lcp_ms": 4395
+     }
+    ]
+   },
+   "status": "ongoing"
+  },
+  {
+   "id": "long_meta",
+   "severity": "low",
+   "kind": "on-page",
+   "title": "Meta descriptions likely cut off",
+   "detail": "7 meta description(s) are longer than 165 characters.",
+   "count": 7,
+   "urls": [
+    "https://www.searchbloom.com/blog/5-steps-to-better-meta-descriptions/",
+    "https://www.searchbloom.com/blog/seo-not-the-sole-path-to-site-traffic/",
+    "https://www.searchbloom.com/blog/three-cheers-for-negative-reviews/",
+    "https://www.searchbloom.com/blog/want-big-ppc-results-think-small/",
+    "https://www.searchbloom.com/blog/meta-descriptions-improve-seo/",
+    "https://www.searchbloom.com/blog/think-like-the-customer/",
+    "https://www.searchbloom.com/blog/social-reputation-management/"
+   ],
+   "data": {},
+   "status": "ongoing"
+  },
+  {
+   "id": "long_title",
+   "severity": "low",
+   "kind": "on-page",
+   "title": "Titles likely cut off in results",
+   "detail": "1 title(s) are longer than 65 characters.",
+   "count": 1,
+   "urls": [
+    "https://www.searchbloom.com/blog/how-to-make-sure-your-seo-delivers-the-roi-you-are-seeking/"
+   ],
+   "data": {},
+   "status": "ongoing"
+  }
+ ],
+ "resolved": [
+  {
+   "id": "missing_meta",
+   "severity": "medium",
+   "kind": "on-page",
+   "title": "Pages without a meta description",
+   "detail": "8 page(s) have no meta description.",
+   "count": 8,
+   "urls": [
+    "https://www.searchbloom.com/sitemap/",
+    "https://www.searchbloom.com/case-studies/ads/ecommerce-seed-store/",
+    "https://www.searchbloom.com/team/jordan-rininger/",
+    "https://www.searchbloom.com/team/elizabeth-wise/",
+    "https://www.searchbloom.com/team/jonathan-rogers/",
+    "https://www.searchbloom.com/team/jordan-conner/",
+    "https://www.searchbloom.com/team/cody-c-jensen/",
+    "https://www.searchbloom.com/team/callie-king-stevens/"
+   ],
+   "data": {},
+   "status": "resolved"
+  },
+  {
+   "id": "h1_missing",
+   "severity": "medium",
+   "kind": "on-page",
+   "title": "Pages without an H1",
+   "detail": "7 page(s) have no H1 heading.",
+   "count": 7,
+   "urls": [
+    "https://www.searchbloom.com/awards/",
+    "https://www.searchbloom.com/contact-us/",
+    "https://www.searchbloom.com/sitemap/",
+    "https://www.searchbloom.com/team/",
+    "https://www.searchbloom.com/tools/",
+    "https://www.searchbloom.com/compare/",
+    "https://www.searchbloom.com/strategy/"
+   ],
+   "data": {},
+   "status": "resolved"
+  },
+  {
+   "id": "h1_multiple",
+   "severity": "low",
+   "kind": "on-page",
+   "title": "Pages with more than one H1",
+   "detail": "2 page(s) have several H1 headings.",
+   "count": 2,
+   "urls": [
+    "https://www.searchbloom.com/blog/surfer-ai-content-review-the-ultimate-guide/",
+    "https://www.searchbloom.com/blog/ultimate-guide-to-shopify-seo-6-steps-for-success/"
+   ],
+   "data": {},
+   "status": "resolved"
+  }
+ ],
+ "first_run": false,
+ "review": {
+  "status": "red",
+  "headline": "7 issue type(s) found across 284 pages.",
+  "priorities": [
+   {
+    "title": "Sitemap pages return a client error",
+    "severity": "critical",
+    "is_new": true,
+    "why": "250 page(s) in the sitemap return HTTP 4xx (likely 404). 250 of them answered 200 yesterday.",
+    "action": "Review the listed URLs.",
+    "urls": [
+     "https://www.searchbloom.com/blog/15-seo-tips-for-ecommerce-seo/",
+     "https://www.searchbloom.com/blog/4-pinterest-tips-for-non-e-commerce-companies/",
+     "https://www.searchbloom.com/blog/5-cro-tips-you-can-use-now/"
+    ]
+   },
+   {
+    "title": "Broken internal links",
+    "severity": "high",
+    "is_new": false,
+    "why": "18 internal link(s) point to URLs that return an error, so visitors and crawlers hit dead ends. Each sits on a live page (linked_from): fix the link there, or redirect the dead URL.",
+    "action": "Review the listed URLs.",
+    "urls": [
+     "https://www.searchbloom.com/agreements/terms-and-conditions/",
+     "https://www.searchbloom.com/blog/seo/",
+     "https://www.searchbloom.com/blog/seo/off-site-optimization/"
+    ]
+   },
+   {
+    "title": "Page speed needs work",
+    "severity": "medium",
+    "is_new": false,
+    "why": "lab LCP 4270 ms (no real-user data for this page).",
+    "action": "Review the listed URLs.",
+    "urls": [
+     "https://www.searchbloom.com/generative-engine-optimization/"
+    ]
+   },
+   {
+    "title": "Page speed needs work",
+    "severity": "medium",
+    "is_new": false,
+    "why": "lab LCP 4365 ms (no real-user data for this page).",
+    "action": "Review the listed URLs.",
+    "urls": [
+     "https://www.searchbloom.com/answer-engine-optimization/"
+    ]
+   },
+   {
+    "title": "Page speed needs work",
+    "severity": "medium",
+    "is_new": false,
+    "why": "lab LCP 4395 ms (no real-user data for this page).",
+    "action": "Review the listed URLs.",
+    "urls": [
+     "https://www.searchbloom.com/ecommerce-seo/"
+    ]
+   }
+  ],
+  "changes": "No changes.",
+  "healthy": [
+   "34 of 284 sitemap pages answer 200"
+  ],
+  "_written_by": "rules (Claude API unavailable)",
+  "notes": []
+ }
+}
